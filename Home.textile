@@ -1,0 +1,3 @@
+此项目为一个房屋租赁系统，使用spring+springMVC+Mybatis编写,项目没有使用任何构建工具，其中需要的依赖包都是已经放在lib下
+jdk信息：java version "1.7.0_45"
+mysql信息：MySQL_5.5.20_winx64 ，其中sql文件在/myhome/WebRoot/sql中，sql包含结构和数据
